@@ -5,8 +5,7 @@ new_grades = grades.copy()
 
 # --------------- BEGIN STUDENT CODE --------------- #
 
-
-
+new_grades.loc["tmutt001", "grade"] = "A"
 
 
 # ---------------- END STUDENT CODE ---------------- #
